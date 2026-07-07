@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rena Choong — Free Property & Finance eBook Guides + Flexi Loan Calculator</title>
+<meta name="description" content="Free training and resources for Malaysian property and personal finance. Download 5 eBook guides plus the bonus Flexi Loan Calculator.">
+<meta property="og:title" content="Free Property & Finance eBook Guides — Rena Choong">
+<meta property="og:description" content="Download 5 free eBook guides + the Flexi Loan Calculator. Learn good vs bad debt, how to become bankable, and how to invest with minimum capital.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/367ee3b4-2c01-4f88-9c6b-f60051bc3639.png">
+<style>
+  :root{
+    --navy:#0f2a43;
+    --navy-2:#153a5c;
+    --deep:#0b2035;
+    --gold:#e0a63c;
+    --gold-2:#c8892a;
+    --ink:#1c2b39;
+    --muted:#5d7186;
+    --bg:#f6f8fb;
+    --card:#ffffff;
+    --line:#e3e9f0;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(15,42,67,.10);
+    --shadow-lg:0 20px 50px rgba(15,42,67,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{line-height:1.2;margin:0 0 .4em;}
+  p{margin:0 0 1em;}
+  a{color:inherit;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px;}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--deep);color:#fff;font-size:.86rem;
+    text-align:center;padding:9px 16px;letter-spacing:.4px;
+  }
+  .topbar strong{color:var(--gold);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:linear-gradient(160deg,#0f2a43 0%,#0b2035 60%,#08192a 100%);
+    color:#fff;position:relative;overflow:hidden;
+    padding:64px 0 76px;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+    background:radial-gradient(circle,rgba(224,166,60,.28),transparent 70%);
+  }
+  .hero .wrap{position:relative;z-index:2;text-align:center;}
+  .eyebrow{
+    display:inline-block;background:rgba(224,166,60,.16);color:var(--gold);
+    border:1px solid rgba(224,166,60,.4);border-radius:999px;
+    padding:7px 18px;font-weight:700;font-size:.8rem;letter-spacing:1.5px;
+    text-transform:uppercase;margin-bottom:22px;
+  }
+  .hero h1{font-size:2.7rem;font-weight:800;max-width:860px;margin:0 auto .5em;}
+  .hero h1 .hl{color:var(--gold);}
+  .hero .sub{font-size:1.14rem;color:#cdd9e6;max-width:640px;margin:0 auto 30px;}
+  .hero-cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--gold);color:var(--deep);font-weight:800;
+    padding:16px 34px;border-radius:999px;text-decoration:none;
+    font-size:1.05rem;box-shadow:0 12px 26px rgba(224,166,60,.35);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .hero-cta:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(224,166,60,.45);}
+  .trust-row{margin-top:26px;color:#9fb2c6;font-size:.9rem;}
+  .trust-row span{margin:0 12px;white-space:nowrap;}
+
+  /* ---------- Section heading ---------- */
+  .section{padding:72px 0;}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 46px;}
+  .section-head .kicker{
+    color:var(--gold-2);font-weight:800;letter-spacing:2px;text-transform:uppercase;
+    font-size:.8rem;margin-bottom:10px;
+  }
+  .section-head h2{font-size:2.05rem;color:var(--navy);}
+  .section-head p{color:var(--muted);font-size:1.05rem;}
+
+  /* ---------- eBook grid ---------- */
+  .grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+  .card .thumb{
+    height:170px;background-size:cover;background-position:center;position:relative;
+    background-color:#dfe7f0;
+  }
+  .card .badge{
+    position:absolute;top:12px;left:12px;background:var(--gold);color:var(--deep);
+    font-weight:800;font-size:.68rem;letter-spacing:1px;text-transform:uppercase;
+    padding:5px 12px;border-radius:999px;
+  }
+  .card .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1;}
+  .card .num{color:var(--gold-2);font-weight:800;font-size:.8rem;letter-spacing:1px;margin-bottom:6px;}
+  .card h3{font-size:1.18rem;color:var(--navy);}
+  .card p{color:var(--muted);font-size:.95rem;margin-bottom:0;flex:1;}
+  .card .tag{
+    margin-top:16px;font-size:.82rem;font-weight:700;color:var(--gold-2);
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .bonus{border:2px solid var(--gold);}
+  .bonus .thumb{background-image:linear-gradient(135deg,#0f2a43,#1c4a72);}
+
+  /* ---------- Opt-in form ---------- */
+  .optin{background:linear-gradient(160deg,#0f2a43,#0b2035);color:#fff;}
+  .optin .wrap{max-width:600px;}
+  .optin .section-head h2{color:#fff;}
+  .optin .section-head p{color:#bccbdb;}
+  .form-card{
+    background:#fff;border-radius:20px;padding:34px 30px;box-shadow:var(--shadow-lg);
+    color:var(--ink);
+  }
+  .form-card label{display:block;font-weight:700;font-size:.9rem;margin:0 0 6px;color:var(--navy);}
+  .form-card input,.form-card select{
+    width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:10px;
+    font-size:1rem;margin-bottom:18px;font-family:inherit;background:#fff;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .form-card input:focus,.form-card select:focus{
+    outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,166,60,.18);
+  }
+  .form-row{display:grid;grid-template-columns:120px 1fr;gap:12px;}
+  .submit-btn{
+    width:100%;background:var(--gold);color:var(--deep);font-weight:800;
+    border:none;padding:16px;border-radius:999px;font-size:1.08rem;cursor:pointer;
+    box-shadow:0 12px 26px rgba(224,166,60,.35);transition:transform .15s ease;
+  }
+  .submit-btn:hover{transform:translateY(-2px);}
+  .form-note{text-align:center;color:var(--muted);font-size:.85rem;margin:14px 0 0;}
+  .form-note strong{color:var(--navy);}
+
+  /* ---------- Podcast / social proof ---------- */
+  .videos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .video{
+    position:relative;padding-bottom:56.25%;height:0;border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow);background:#000;
+  }
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+
+  /* ---------- Footer ---------- */
+  .footer{background:var(--deep);color:#cdd9e6;padding:50px 0 34px;text-align:center;}
+  .footer h3{color:#fff;font-size:1.25rem;}
+  .socials{display:flex;justify-content:center;gap:14px;margin:18px 0 22px;flex-wrap:wrap;}
+  .socials a{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);padding:10px 20px;border-radius:999px;
+    text-decoration:none;color:#fff;font-weight:600;font-size:.9rem;transition:background .15s ease;
+  }
+  .socials a:hover{background:rgba(224,166,60,.22);border-color:var(--gold);}
+  .footer .email{color:var(--gold);font-weight:600;text-decoration:none;}
+  .footer .fine{margin-top:24px;font-size:.8rem;color:#7d92a8;}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .videos{grid-template-columns:1fr;}
+    .hero h1{font-size:2.15rem;}
+  }
+  @media(max-width:600px){
+    .grid{grid-template-columns:1fr;}
+    .hero{padding:48px 0 56px;}
+    .hero h1{font-size:1.8rem;}
+    .section{padding:52px 0;}
+    .form-row{grid-template-columns:100px 1fr;}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar"><strong>FREE</strong> TRAINING &amp; RESOURCES — eBook Guides, Templates &amp; the Flexi Loan Calculator</div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Property &amp; Personal Finance · Malaysia</span>
+      <h1>Build wealth through property — starting with <span class="hl">smarter loans &amp; a bankable profile</span></h1>
+      <p class="sub">Grab my 5 free eBook guides plus the bonus Flexi Loan Calculator. Learn what banks actually look for, how to cut bad debt, and how to invest with minimum capital.</p>
+      <a class="hero-cta" href="#get">Send me the FREEBIES →</a>
+      <div class="trust-row">
+        <span>✅ 5 eBook guides</span>
+        <span>✅ Flexi Loan Calculator</span>
+        <span>✅ No spam, ever</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- eBook grid -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">What's inside</div>
+        <h2>5 Guides + 1 Calculator to help you succeed</h2>
+        <p>Everything you need to understand loans, become bankable, and start building a property portfolio — even with little to no downpayment.</p>
+      </div>
+
+      <div class="grid">
+        <!-- 1 -->
+        <article class="card">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/f157fc15-d704-4ca0-975f-172b7db58e4d.jpg')">
+            <span class="badge">eBook</span>
+          </div>
+          <div class="body">
+            <div class="num">Guide 01</div>
+            <h3>Not All Debts &amp; Loans Are Equal</h3>
+            <p>Understand good debt vs bad debt before you borrow. A housing loan is a long-term commitment — know the types of mortgage loans in Malaysia first.</p>
+            <span class="tag">📘 Free download</span>
+          </div>
+        </article>
+        <!-- 2 -->
+        <article class="card">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/aca3c460-fcd2-4023-a8c7-a0e96ba39c7c.jpg')">
+            <span class="badge">eBook</span>
+          </div>
+          <div class="body">
+            <div class="num">Guide 02</div>
+            <h3>Pay Off Your Bad Debts</h3>
+            <p>High-interest bad debt can hold back your investing. Learn a step-by-step method to reduce monthly commitments by 30%–50% within 6 months.</p>
+            <span class="tag">📘 Free download</span>
+          </div>
+        </article>
+        <!-- 3 -->
+        <article class="card">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/eeb12c5d-3406-43e3-ab10-975a797ff856.jpg')">
+            <span class="badge">eBook</span>
+          </div>
+          <div class="body">
+            <div class="num">Guide 03</div>
+            <h3>Are You Bankable?</h3>
+            <p>Leveraging the bank — "Other People's Money" — is key to financing. Make sure your profile looks bankable from the bank's point of view.</p>
+            <span class="tag">📘 Free download</span>
+          </div>
+        </article>
+        <!-- 4 -->
+        <article class="card">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/7e055b21-cf7d-45c0-af14-3f853bea6442.jpg')">
+            <span class="badge">eBook</span>
+          </div>
+          <div class="body">
+            <div class="num">Guide 04</div>
+            <h3>Are You a First-Time Homebuyer?</h3>
+            <p>Beyond being bankable, there are financing options that may suit you right now — especially if you're looking for zero-downpayment routes.</p>
+            <span class="tag">📘 Free download</span>
+          </div>
+        </article>
+        <!-- 5 -->
+        <article class="card">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/70475ad4-89b6-4ecf-a558-3c40a41ff6f8.jpg')">
+            <span class="badge">eBook</span>
+          </div>
+          <div class="body">
+            <div class="num">Guide 05</div>
+            <h3>Want to Invest, But No Downpayment?</h3>
+            <p>Build toward an RM5mil property portfolio for wealth and retirement. Ideas to increase savings and buy property using minimum capital.</p>
+            <span class="tag">📘 Free download</span>
+          </div>
+        </article>
+        <!-- Bonus -->
+        <article class="card bonus">
+          <div class="thumb" style="background-image:url('https://us-ms.gr-cdn.com/getresponse-Iy3nB/photos/90988f66-aa72-432d-9544-c983554c3640.jpg')">
+            <span class="badge">Bonus</span>
+          </div>
+          <div class="body">
+            <div class="num">Bonus Tool</div>
+            <h3>Flexi Loan Calculator</h3>
+            <p>See how much interest you could save with just RM50 extra per month. A simple template to plan your repayments smarter. What are you waiting for?</p>
+            <span class="tag">🧮 Free calculator</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opt-in form -->
+  <section class="section optin" id="get">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Instant access</div>
+        <h2>Download to help you succeed</h2>
+        <p>Enter your details and I'll send the full bundle straight to your inbox.</p>
+      </div>
+
+      <div class="form-card">
+        <!--
+          ============================================================
+          GETRESPONSE FORM INTEGRATION POINT
+          ------------------------------------------------------------
+          This is a styled placeholder form. To make it capture real
+          subscribers into your GetResponse list, do ONE of the following:
+
+          OPTION A (easiest) — Replace this entire <form>...</form> block
+          with the embed code GetResponse gives you:
+          GetResponse dashboard → Forms and Popups → your form →
+          "Publish" → "Copy and paste the code" (JS or HTML).
+
+          OPTION B — Keep this design and wire the action:
+          1. Set the form's `action` to your GetResponse form URL.
+          2. Add the required hidden fields GetResponse specifies
+             (campaign token / webform id).
+          3. Make sure the field `name` attributes match what your
+             GetResponse form expects (usually name, email, custom fields).
+
+          Send me your embed code or campaign token and I'll finalise it.
+          ============================================================
+        -->
+        <form action="#" method="post" onsubmit="return handleSubmit(event)">
+          <label for="fname">Name *</label>
+          <input type="text" id="fname" name="name" placeholder="Your full name" required>
+
+          <label for="femail">Email *</label>
+          <input type="email" id="femail" name="email" placeholder="you@example.com" required>
+
+          <label for="fphone">Phone (country code required, e.g. +60 / +65) *</label>
+          <div class="form-row">
+            <select id="fprefix" name="phone_prefix" required aria-label="Country code">
+              <option value="+60" selected>🇲🇾 +60</option>
+              <option value="+65">🇸🇬 +65</option>
+              <option value="+62">🇮🇩 +62</option>
+              <option value="+66">🇹🇭 +66</option>
+              <option value="+63">🇵🇭 +63</option>
+              <option value="+84">🇻🇳 +84</option>
+              <option value="+673">🇧🇳 +673</option>
+              <option value="+61">🇦🇺 +61</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+1">🇺🇸 +1</option>
+            </select>
+            <input type="tel" id="fphone" name="phone" placeholder="12 345 6789" required>
+          </div>
+
+          <button type="submit" class="submit-btn">Send me the FREEBIES! →</button>
+          <p class="form-note">Don't worry, <strong>no spam.</strong> I only spam in my own social media! 😉</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Podcast appearances -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">As featured</div>
+        <h2>My Podcast Appearances</h2>
+        <p>Catch some of the conversations where I share property and financing strategies.</p>
+      </div>
+      <div class="videos">
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VC4FharQZNs?modestbranding=1&rel=0" title="Podcast appearance 1" allowfullscreen loading="lazy"></iframe></div>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/6X75DuYkrqY?modestbranding=1&rel=0" title="Podcast appearance 2" allowfullscreen loading="lazy"></iframe></div>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/aLIqDAlm7lw?modestbranding=1&rel=0" title="Podcast appearance 3" allowfullscreen loading="lazy"></iframe></div>
+        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/fFdh_UIMs0A?modestbranding=1&rel=0" title="Podcast appearance 4" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <h3>Follow me for more</h3>
+      <div class="socials">
+        <a href="https://www.instagram.com/renac57/" target="_blank" rel="noopener">📷 Instagram</a>
+        <a href="https://www.facebook.com/rena.choong" target="_blank" rel="noopener">👍 Facebook</a>
+        <a href="https://youtube.com/playlist?list=PLKMAC3SlKGwULne_GjNBFl4sTyERuoTTW" target="_blank" rel="noopener">▶️ YouTube</a>
+      </div>
+      <p>For property &amp; speaking enquiries 📧 <a class="email" href="mailto:consultancyrena@gmail.com">consultancyrena@gmail.com</a></p>
+      <p class="fine">© <span id="yr"></span> Rena Choong. All rights reserved. This material is educational and not financial advice.</p>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Placeholder submit handler — replace with GetResponse integration (see comment in form).
+  function handleSubmit(e){
+    e.preventDefault();
+    alert("Thanks! ✅ This is a demo form.\n\nConnect your GetResponse embed/campaign token and this will deliver the eBook bundle automatically.");
+    return false;
+  }
+</script>
+</body>
+</html>
